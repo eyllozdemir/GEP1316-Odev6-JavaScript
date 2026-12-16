@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Portfolyo | Eylül Sena Özdemir</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Eylül Sena Özdemir</h1>
+        <p>Pharmacy Student | Science & Technology</p>
+
+        <nav aria-label="Ana menü">
+            <a href="#hakkimda">Hakkımda</a>
+            <a href="#ilgi-alanlari">İlgi Alanlarım</a>
+            <a href="#projeler">Projelerim</a>
+            <a href="#deneyimler">Deneyimlerim</a>
+            <a href="#iletisim">İletişim</a>
+        </nav>
+        <button id="theme" type="button" aria-pressed="false">Karanlık mod</button>
+    </header>
+
+    <main>
+
+        <section id="hakkimda">
+            <h2>Hakkımda</h2>
+
+            <img
+                src="https://cdn-icons-png.flaticon.com/512/4320/4320337.png"
+                alt="Eczacılığı temsil eden eczane binası simgesi"
+                class="profile-image">
+
+            <p>
+                Bahçeşehir Üniversitesi Eczacılık Fakültesi
+                4. sınıf öğrencisiyim. İlaç geliştirme,
+                farmasötik teknoloji ve bilimsel araştırma
+                alanlarına ilgi duyuyorum.
+            </p>
+
+            <p>
+                Eczacılık eğitimimin yanı sıra yazılım,
+                yapay zekâ ve sağlık teknolojileri alanlarında
+                kendimi geliştirmeyi amaçlıyorum.
+            </p>
+
+            <p>
+                Gelecekte farmasötik bilimler alanında doktora
+                yapmayı ve akademik kariyerime devam etmeyi
+                hedefliyorum.
+            </p>
+        </section>
+
+        <section id="ilgi-alanlari">
+            <h2>İlgi Alanlarım</h2>
+
+            <ul>
+                <li>Pharmaceutical Technology</li>
+                <li>Drug Delivery Systems</li>
+                <li>Transdermal Drug Delivery Systems</li>
+                <li>İlaç geliştirme ve bilimsel araştırma</li>
+                <li>Yapay zekâ ve sağlık teknolojileri</li>
+                <li>Python programlama</li>
+            </ul>
+        </section>
+
+        <section id="projeler">
+            <h2>Projelerim</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>PharmaDose</h3>
+
+                    <p>
+                        İlaç kullanım saatlerini, dozlarını
+                        ve kullanım sürelerini planlamak için
+                        geliştirilmiş Python uygulaması.
+                    </p>
+
+                    <p><strong>Teknoloji:</strong> Python</p>
+                </article>
+
+                <article class="card">
+                    <h3>Çözelti Konsantrasyonu Hesaplayıcısı</h3>
+
+                    <p>
+                        Farmasötik çözeltilerin konsantrasyonunu
+                        hesaplamayı kolaylaştırmak amacıyla
+                        geliştirilmiş Python uygulaması.
+                    </p>
+
+                    <p><strong>Teknoloji:</strong> Python</p>
+                </article>
+
+                <article class="card">
+                    <h3>PharmaStock</h3>
+
+                    <p>
+                        Eczanelerde ilaç stoklarının kaydedilmesi,
+                        listelenmesi ve takip edilmesini
+                        kolaylaştırmayı amaçlayan uygulama.
+                    </p>
+
+                    <p><strong>Teknoloji:</strong> Python</p>
+
+                    <a href="https://github.com/eyllozdemir/GEP1316-Odev4-PharmaStock">
+                        GitHub Projesini İncele
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="deneyimler">
+            <h2>Staj Deneyimlerim</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Santa Farma İlaç</h3>
+
+                    <p>
+                        <strong>
+                            Ruhsatlandırma Departmanı Stajı
+                        </strong>
+                    </p>
+
+                    <p>2026</p>
+
+                    <p>
+                        CTD dosyaları, ruhsatlandırma süreçleri,
+                        varyasyon başvuruları, ürün bilgileri
+                        ve farmakovijilans alanlarında
+                        deneyim kazandım.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Belgin Eczanesi</h3>
+
+                    <p>
+                        <strong>Serbest Eczane Stajı</strong>
+                    </p>
+
+                    <p>2026</p>
+
+                    <p>
+                        Reçete değerlendirme, hasta danışmanlığı,
+                        ilaç stok yönetimi ve eczane uygulamaları
+                        konusunda deneyim kazandım.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="iletisim">
+            <h2>İletişim</h2>
+
+            <p>
+                Projelerim ve akademik çalışmalarım hakkında
+                iletişim kurmak için aşağıdaki örnek formu
+                kullanabilirsiniz.
+            </p>
+
+            <form id="contact" novalidate>
+
+                <label for="name">Ad Soyad</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Adınızı ve soyadınızı giriniz"
+                    required>
+
+                <label for="email">E-posta</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="ornek@email.com"
+                    required>
+
+                <label for="message">Mesajınız</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Mesajınızı yazınız"
+                    required></textarea>
+
+                <button type="submit">Gönder</button>
+                <p id="status" role="status"></p>
+
+            </form>
+
+            <p>
+                Bu form eğitim amaçlıdır. Girdiler yalnızca tarayıcıda doğrulanır; kaydedilmez veya sunucuya gönderilmez. Lütfen örnek bilgiler kullanın.
+            </p>
+        </section>
+
+    <section id="sayac"><h2>Etkileşim sayacı</h2><p id="count" aria-live="polite">0</p><div class="counter"><button id="plus">Artır</button><button id="minus">Azalt</button><button id="reset">Sıfırla</button></div></section>
+    </main>
+
+    <footer>
+        <p>© 2026 Eylül Sena Özdemir</p>
+
+        <p>
+            Bahçeşehir Üniversitesi |
+            Eczacılık Fakültesi
+        </p>
+
+        <p>
+            GEP1316 Kodlama Okuryazarlığı - Ödev 6
+        </p>
+    </footer>
+
+</body>
+</html>
+
